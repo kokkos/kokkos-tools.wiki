@@ -24,7 +24,7 @@ This produces:
 Load the tool with `KOKKOS_TOOLS_LIBS`:
 
 ```bash
-export KOKKOS_TOOLS_LIBS={PATH_TO_TOOL_DIRECTORY}/kp_kernel_timer.so
+export KOKKOS_TOOLS_LIBS={PATH_TO_TOOL_DIRECTORY}/libkp_kernel_timer.so
 ./application COMMANDS
 ```
 
@@ -57,24 +57,24 @@ If neither `KOKKOS_TOOLS_TIMER_JSON` nor `KOKKOS_TOOLS_TIMER_BINARY` is enabled,
 Examples:
 
 ```bash
-export KOKKOS_TOOLS_LIBS={PATH_TO_TOOL_DIRECTORY}/kp_kernel_timer.so
+export KOKKOS_TOOLS_LIBS={PATH_TO_TOOL_DIRECTORY}/libkp_kernel_timer.so
 ./application COMMANDS
 ```
 
 ```bash
-export KOKKOS_TOOLS_LIBS={PATH_TO_TOOL_DIRECTORY}/kp_kernel_timer.so
+export KOKKOS_TOOLS_LIBS={PATH_TO_TOOL_DIRECTORY}/libkp_kernel_timer.so
 export KOKKOS_TOOLS_TIMER_JSON=1
 ./application COMMANDS
 ```
 
 ```bash
-export KOKKOS_TOOLS_LIBS={PATH_TO_TOOL_DIRECTORY}/kp_kernel_timer.so
+export KOKKOS_TOOLS_LIBS={PATH_TO_TOOL_DIRECTORY}/libkp_kernel_timer.so
 export KOKKOS_TOOLS_TIMER_BINARY=1
 ./application COMMANDS
 ```
 
 ```bash
-export KOKKOS_TOOLS_LIBS={PATH_TO_TOOL_DIRECTORY}/kp_kernel_timer.so
+export KOKKOS_TOOLS_LIBS={PATH_TO_TOOL_DIRECTORY}/libkp_kernel_timer.so
 export KOKKOSP_OUTPUT_DELIM=,
 ./application COMMANDS
 ```

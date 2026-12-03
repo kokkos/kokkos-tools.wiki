@@ -37,14 +37,14 @@ In that mode, the profiler name associated with this tool is `space-time-stack`.
 Load the tool with `KOKKOS_TOOLS_LIBS`:
 
 ```bash
-export KOKKOS_TOOLS_LIBS={PATH_TO_TOOL_DIRECTORY}/kp_space_time_stack.so
+export KOKKOS_TOOLS_LIBS={PATH_TO_TOOL_DIRECTORY}/libkp_space_time_stack.so
 ./application
 ```
 
 Or with the Kokkos command-line option:
 
 ```bash
-./application --kokkos-tools-libs={PATH_TO_TOOL_DIRECTORY}/kp_space_time_stack.so
+./application --kokkos-tools-libs={PATH_TO_TOOL_DIRECTORY}/libkp_space_time_stack.so
 ```
 
 The current implementation records:
@@ -59,11 +59,11 @@ The current implementation records:
 The tool supports Kokkos tool help and argument parsing:
 
 ```bash
-./application --kokkos-tools-help --kokkos-tools-libs={PATH_TO_TOOL_DIRECTORY}/kp_space_time_stack.so
+./application --kokkos-tools-help --kokkos-tools-libs={PATH_TO_TOOL_DIRECTORY}/libkp_space_time_stack.so
 ```
 
 ```bash
-./application --kokkos-tools-libs={PATH_TO_TOOL_DIRECTORY}/kp_space_time_stack.so --kokkos-tools-args="0.5"
+./application --kokkos-tools-libs={PATH_TO_TOOL_DIRECTORY}/libkp_space_time_stack.so --kokkos-tools-args="0.5"
 ```
 
 The single positional tool argument is a decimal threshold in percent of parent time. Entries below that threshold are omitted from the printed report. The default threshold is `0.1`.
@@ -71,7 +71,7 @@ The single positional tool argument is a decimal threshold in percent of parent 
 Equivalent environment-variable configuration is available through `KOKKOS_TOOLS_ARGS`:
 
 ```bash
-export KOKKOS_TOOLS_LIBS={PATH_TO_TOOL_DIRECTORY}/kp_space_time_stack.so
+export KOKKOS_TOOLS_LIBS={PATH_TO_TOOL_DIRECTORY}/libkp_space_time_stack.so
 export KOKKOS_TOOLS_ARGS="0.5"
 ./application
 ```
