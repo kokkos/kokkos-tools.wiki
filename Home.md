@@ -14,7 +14,7 @@ A typical workflow is:
 2. Identify those libraries to the application via `KOKKOS_TOOLS_LIBS` or `--kokkos-tools-libs`.
 3. Set any tool-specific environment variables, then run the application.
 
-### Example: sampler with memory events
+### Example: memory events
 
 Configure, build, and install with CMake (recommended):
 
@@ -26,16 +26,14 @@ make
 make install
 ```
 
-Load the sampler and memory-events libraries, configure sampling and fencing, and run:
+Load the memory-events library and run:
 
 ```bash
-export KOKKOS_TOOLS_LIBS="${YOUR_KTO_INSTALL}/lib/libkp_kokkos_sampler.so;${YOUR_KTO_INSTALL}/lib/libkp_memory_events.so"
-export KOKKOS_TOOLS_SAMPLER_SKIP=1
-export KOKKOS_TOOLS_GLOBALFENCES=1
+export KOKKOS_TOOLS_LIBS="${YOUR_KTO_INSTALL}/lib/libkp_memory_events.so"
 ./myKokkosApp.exe
 ```
 
-In this configuration, `KOKKOS_TOOLS_SAMPLER_SKIP=1` forwards every other Kokkos kernel invocation, and `KOKKOS_TOOLS_GLOBALFENCES=1` inserts global fences so memory-event state is consistent at sampling points.
+This configuration loads the `memory-events` tool directly and writes its event and per-memory-space usage output for the application run.
 
 ### Command-line selection of tools libraries
 
